@@ -1,2 +1,2 @@
-## Legal Documentation between Front-End Developers Miami and Code for Miami Inc
+## Legal Documentation between Front-End Developers Miami 
 
