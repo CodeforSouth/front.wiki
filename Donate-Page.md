@@ -5,8 +5,7 @@
 ![Step 1](https://imgur.com/XGY6kbA.png)
 
 ### Click on Front-End Developers Tier 
-![Step 2](https://imgur.com/PQOrFuR.png)
+![Step 2](https://imgur.com/UB0Ojaa.png) 
 
 ### Add your payment details
-![Step 3](https://imgur.com/UB0Ojaa.png) 
-
+![Step 3](https://imgur.com/PQOrFuR.png)
