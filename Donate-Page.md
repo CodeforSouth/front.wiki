@@ -1,12 +1,12 @@
-How to Donate to Front-End Developers Miami
+## How to Donate to Front-End Developers Miami
 
 
 Go to the GitHub Sponsorship page
-![photo](https://imgur.com/XGY6kbA.png)
+![Step 1](https://imgur.com/XGY6kbA.png)
 
 Click on Front-End Developers Tier 
-![](https://imgur.com/PQOrFuR)
+![Step 2](https://imgur.com/PQOrFuR.png)
 
 Add your payment details
-![](https://imgur.com/UB0Ojaa) 
+![Step 3](https://imgur.com/UB0Ojaa.png) 
 
